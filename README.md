@@ -8,9 +8,8 @@
 
 A person always checks a fix before anything changes.
 
-| | |
-|---|---|
 | **Try it now** (free, nothing to install) | [Open the live app](https://debugpilot-x4kn.onrender.com/scan) |
+|---|---|
 | **See an example result** | [Example report](https://brianohjiho-web.github.io/debugpilot/report/) |
 | **Scan any page with one click** | [Chrome add-on](#chrome-add-on) |
 | **Get the full version** | [Download for Windows or Mac](https://github.com/brianohjiho-web/debugpilot/archive/refs/heads/main.zip) |
